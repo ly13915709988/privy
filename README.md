@@ -61,6 +61,27 @@ print(audit_report(result))
 
 ---
 
+## 企业版
+
+需要私有化部署、自定义脱敏策略、审计日志、SSO？
+📧 enterprise@privy.dev
+
+---
+
+## 赞助
+
+如果 privy 帮你降低了泄密风险，请考虑赞助：
+
+| 档位 | 价格 | 回报 |
+|---|---|---|
+| ☕ 咖啡 | $5/月 | 你的名字进 README 致谢 |
+| 🚀 支持者 | $20/月 | 优先 issue 响应 + 你的 logo 上 README |
+| 🏢 企业赞助 | $100/月 | 私有化部署咨询 1 小时 + 企业版折扣 |
+
+👉 [GitHub Sponsors](https://github.com/sponsors/ly13915709988)
+
+---
+
 ## License
 
 MIT
