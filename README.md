@@ -3,6 +3,9 @@
 > **用云端模型，但别让云端看到你的机密。**
 > privy 是单云端隐私分片代理：分片+加噪+诱饵+审计，大幅提高服务商拼凑原文的成本。
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![CI](https://github.com/ly13915709988/privy/actions/workflows/ci.yml/badge.svg)](https://github.com/ly13915709988/privy/actions)
+
 ---
 
 ## 为什么需要它
@@ -13,9 +16,18 @@
 现有脱敏工具（PasteGuard / Maskit / cordon）只做 PII 正则脱敏，
 对「物质名、参数、业务术语」无能为力，且假装脱敏无副作用。
 
-privy  Different approach：**分片+加噪+诱饵**，让服务商拿到的是碎片，拼不出全貌。
+privy Different approach：**分片+加噪+诱饵**，让服务商拿到的是碎片，拼不出全貌。
 
 ---
+
+## 安装与测试
+
+```bash
+git clone https://github.com/ly13915709988/privy.git
+cd privy
+python -m pip install -e .
+python -m unittest discover -s tests
+```
 
 ## 它怎么处理
 
@@ -52,6 +64,16 @@ print(audit_report(result))
 ```
 
 ---
+
+## 三者分工（judgeguard / privy / local-first）
+
+| 项目 | 定位 | 保证强度 |
+|---|---|---|
+| **judgeguard** | LLM-as-a-Judge 监理 | 给 judge 做可信度体检 |
+| **privy** | 单云端隐私分片代理 | 分片+加噪+诱饵，提高拼凑成本 |
+| **local-first** | 本地特征提取 | 云端根本拿不到原文（最强） |
+
+可组合使用；local-first 保证最强，privy 保证弱一些。
 
 ## 诚实声明
 
