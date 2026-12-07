@@ -78,7 +78,7 @@ print(audit_report(result))
 | 🚀 支持者 | $20/月 | 优先 issue 响应 + 你的 logo 上 README |
 | 🏢 企业赞助 | $100/月 | 私有化部署咨询 1 小时 + 企业版折扣 |
 
-👉 [GitHub Sponsors](https://github.com/sponsors/ly13915709988)
+👉 [Open Collective](https://opencollective.com/li-yong)
 
 ---
 
