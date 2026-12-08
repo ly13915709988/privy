@@ -75,6 +75,7 @@ print(audit_report(result))
 ```bash
 git clone https://github.com/ly13915709988/privy.git
 cd privy
+pip install privy-shield
 python -m pip install -e .
 python -m unittest discover -s tests
 ```

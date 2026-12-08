@@ -27,6 +27,7 @@ privy Different approach：**分片+加噪+诱饵**，让服务商拿到的是�
 ```bash
 git clone https://github.com/ly13915709988/privy.git
 cd privy
+pip install privy-shield
 python -m pip install -e .
 python -m unittest discover -s tests
 ```
