@@ -3,8 +3,8 @@ requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "privy"
-version = "0.1.0"
+name = "privy-shield"
+version = "0.1.1"
 description = "Single-cloud privacy sharding proxy: split+noise+decoy+audit to raise reassembly cost"
 readme = "README.md"
 requires-python = ">=3.9"
